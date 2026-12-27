@@ -106,5 +106,32 @@
       "scrollY": 0,
       "reviewed": true
     }
+  },
+  {
+    "repositoryId": 1514218459,
+    "repository": "px8o/v34-audit",
+    "slug": "v34-audit",
+    "url": "https://px8.org/v34-audit/",
+    "deploymentId": 8887813695,
+    "deployedRevision": "701b635be28788894d9e620da2d840d6e024ae2b",
+    "publishedAt": "2026-12-27T20:23:10Z",
+    "evidenceUrl": "https://api.github.com/repos/px8o/v34-audit/deployments/8887813695/statuses",
+    "title": "FedRAMP v34 Audit",
+    "type": "Research",
+    "description": "Compare the draft FedRAMP rules with v33, review community questions and explore proposed updates to the 2026 site.",
+    "illustration": "sources/illustrations/v34-audit.svg",
+    "screenshot": {
+      "path": "sources/screenshots/v34-audit.jpg",
+      "url": "https://px8.org/v34-audit/",
+      "capturedAt": "2026-12-27T20:24:07.895Z",
+      "deployedRevision": "701b635be28788894d9e620da2d840d6e024ae2b",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "scrollY": 0,
+      "tool": "cua_repl in-app browser (CDP Page.captureScreenshot)",
+      "reviewed": true
+    }
   }
 ]

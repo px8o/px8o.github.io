@@ -1,0 +1,55 @@
+{
+  "projects": [
+    {
+      "repositoryId": 1501358654,
+      "repository": "px8o/farmbill",
+      "slug": "farmbill",
+      "url": "https://px8.org/farmbill/",
+      "deploymentId": 8885609664,
+      "deployedRevision": "89870536182af9c8d136fbeb380d9567e97c0c37",
+      "publishedAt": "2026-12-27T17:51:27Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/farmbill/deployments/8885609664/statuses"
+    },
+    {
+      "repositoryId": 1477118302,
+      "repository": "px8o/fr-rules",
+      "slug": "fr-rules",
+      "url": "https://px8.org/fr-rules/",
+      "deploymentId": 8849764397,
+      "deployedRevision": "96fae7901e2bbd7435af31152c6fccc2dc0f6f65",
+      "publishedAt": "2026-12-25T20:19:04Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/fr-rules/deployments/8849764397/statuses"
+    },
+    {
+      "repositoryId": 1474993494,
+      "repository": "px8o/inforegs-web",
+      "slug": "inforegs-web",
+      "url": "https://px8.org/inforegs-web/",
+      "deploymentId": 8885618258,
+      "deployedRevision": "ade413ec5b01c97f6ed0f4d0e0a47db3645e6b9c",
+      "publishedAt": "2026-12-27T17:52:21Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/inforegs-web/deployments/8885618258/statuses"
+    },
+    {
+      "repositoryId": 1437039476,
+      "repository": "px8o/pdftoweb",
+      "slug": "pdftoweb",
+      "url": "https://px8.org/pdftoweb/",
+      "deploymentId": 8885624944,
+      "deployedRevision": "d8a5fc0573ee44944f4cd8b4da5090d39584e1ac",
+      "publishedAt": "2026-12-27T17:52:34Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/pdftoweb/deployments/8885624944/statuses"
+    },
+    {
+      "repositoryId": 1514218459,
+      "repository": "px8o/v34-audit",
+      "slug": "v34-audit",
+      "url": "https://px8.org/v34-audit/",
+      "deploymentId": 8887813695,
+      "deployedRevision": "701b635be28788894d9e620da2d840d6e024ae2b",
+      "publishedAt": "2026-12-27T20:23:10Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/v34-audit/deployments/8887813695/statuses"
+    }
+  ],
+  "issues": []
+}
