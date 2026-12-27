@@ -30,3 +30,33 @@ test('reject a screenshot or another project’s drawing in the illustration slo
     assert.throws(() => validate(copy));
   }
 });
+
+test('the index goes directly from the disclaimer to the list of projects', () => {
+  const html = readFileSync('index.html', 'utf8');
+  assert.match(html, /<\/aside>\s*<ol id="projects"/);
+  assert.doesNotMatch(html, /fedramp-snapshots|Marketplace snapshots|\.archive\b/i);
+});
+
+test('published catalog, profile, source and Class A redirect use the current site', () => {
+  const html = readFileSync('index.html', 'utf8');
+  assert.equal(readFileSync('CNAME', 'utf8').trim(), 'px8.org');
+  assert(html.includes('<link rel="canonical" href="https://px8.org/">'));
+  assert(html.includes('aria-label="px8.org home"'));
+  assert(html.includes('href="https://github.com/px8o"'));
+  assert(html.includes('href="https://github.com/px8o/px8o.github.io"'));
+  const redirect = readFileSync('class-a/index.html', 'utf8');
+  assert(redirect.includes('href="https://px8.org/fr-rules/?type=20x&amp;class=A"'));
+  for (const p of projects) {
+    assert.equal(p.url, `https://px8.org/${p.slug}/`);
+    assert.equal(p.repository, `px8o/${p.slug}`);
+  }
+});
+
+test('reject misdirected project links even with matching capture or evidence URLs', () => {
+  const p = projects[0];
+  const url = 'https://px8.org/another-project/';
+  assert.throws(() => validate([{...p, url, screenshot: {...p.screenshot, url}}]));
+  const repository = `another-owner/${p.slug}`;
+  const evidenceUrl = `https://api.github.com/repos/${repository}/deployments/${p.deploymentId}/statuses`;
+  assert.throws(() => validate([{...p, repository, evidenceUrl}]));
+});

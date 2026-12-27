@@ -1,5 +1,6 @@
 import {readFile, writeFile} from 'node:fs/promises';
 import {validate, sorted, escape as e, disclaimer} from './catalog.mjs';
+import {owner, domain} from './site.mjs';
 
 const projects = JSON.parse(await readFile('data/catalog.json'));
 validate(projects);
@@ -23,8 +24,11 @@ const entries = sorted(projects).map((p, i) => {
 }).join('\n');
 
 let html = await readFile('templates/page.html', 'utf8');
-const fields = {CSS: await readFile('templates/style.css', 'utf8'), DISCLAIMER: e(disclaimer), ENTRIES: entries};
-html = html.replace(/{{(CSS|DISCLAIMER|ENTRIES)}}/g, (_, key) => fields[key]);
+const fields = {
+  CSS: await readFile('templates/style.css', 'utf8'), DISCLAIMER: e(disclaimer), ENTRIES: entries,
+  DOMAIN: e(domain), OWNER: e(owner)
+};
+html = html.replace(/{{(CSS|DISCLAIMER|ENTRIES|DOMAIN|OWNER)}}/g, (_, key) => fields[key]);
 if (process.argv.includes('--check')) {
   if (html !== await readFile('index.html', 'utf8')) throw Error('Generated HTML is stale');
   console.log('Generated HTML is current');

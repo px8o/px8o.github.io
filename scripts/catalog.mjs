@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {owner, origin} from './site.mjs';
 export const disclaimer='All sites in this collection are entirely AI-generated personal experiments, prototypes, or research projects. They are unofficial and do not represent any organization or government agency. Verify information against original sources.';
 export const types=['Research','Prototype','Experiment'];
 export function sorted(projects){return [...projects].sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)||a.title.localeCompare(b.title,'en'));}
@@ -7,8 +8,8 @@ export function validate(projects){
  for(const field of ['repositoryId','slug','url'])assert.equal(new Set(projects.map(p=>p[field])).size,projects.length,`Duplicate ${field}`);
  for(const p of projects){
   assert(Number.isSafeInteger(p.repositoryId));assert(/^[a-z0-9-]+$/.test(p.slug));
-  assert.equal(new URL(p.url).origin,'https://pwai.dev');assert.notEqual(new URL(p.url).pathname,'/');
-  assert.equal(p.repository,`pete-wai/${p.slug}`);assert(types.includes(p.type));
+  assert.equal(p.url,`${origin}/${p.slug}/`);
+  assert.equal(p.repository,`${owner}/${p.slug}`);assert(types.includes(p.type));
   for(const field of ['title','description'])assert(typeof p[field]==='string'&&p[field].trim().length>0);
   assert(Number.isFinite(Date.parse(p.publishedAt))&&Date.parse(p.publishedAt)<=Date.now());
   assert(/^[0-9a-f]{40}$/.test(p.deployedRevision));assert(Number.isSafeInteger(p.deploymentId));

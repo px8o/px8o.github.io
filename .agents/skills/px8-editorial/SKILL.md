@@ -1,9 +1,9 @@
 ---
-name: pwai-editorial
-description: Design and review the pwai.dev project index, its project rows and original SVG illustrations. Use for homepage UI, copy hierarchy, responsive behavior and artwork in this repository.
+name: px8-editorial
+description: Design and review the px8.org project index, its project rows and original SVG illustrations. Use for homepage UI, copy hierarchy, responsive behavior and artwork in this repository.
 ---
 
-# pwai.dev editorial design
+# px8.org editorial design
 
 Readers come here to choose a project. Open with Pete Wai’s identity and a direct heading. Keep the full disclaimer visible before the ordered list. Preserve the published URLs, dates and chronological order. See AGENTS.md for publication boundaries and the review procedure.
 

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Pete Wai’s independent research projects on federal information policy, cloud security and public records.">
-<link rel="canonical" href="https://pwai.dev/">
+<link rel="canonical" href="https://px8.org/">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf7ee">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#24221f">
-<title>Research projects by Pete Wai · pwai.dev</title>
+<title>Research projects by Pete Wai · px8.org</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <style>
 :root {
@@ -51,9 +51,7 @@ header { flex-wrap: wrap; gap: 4px 20px; padding: 17px 0; border-bottom: 1px sol
 h1, h2 { font-family: var(--serif); font-weight: 400; margin: 0 }
 h1 { margin-block: 36px 18px; font-size: clamp(2.2rem, 6vw, 4.1rem); line-height: 1.06; letter-spacing: -.05em }
 aside { max-width: 86ch; padding-left: 16px; border-left: 3px solid var(--accent); color: var(--body); font-size: .92rem; line-height: 1.55 }
-.archive { display: flex; align-items: center; gap: .5rem; width: fit-content; min-height: 44px; margin: 12px 0; color: var(--accent); font-weight: 600 }
-.archive span { font-size: 1.25em }
-ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink) }
+ol { margin: 24px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink) }
 li { border-bottom: 1px solid var(--line) }
 .project {
   position: relative; display: grid; align-content: center;
@@ -80,7 +78,7 @@ footer a { width: fit-content }
   .github { font-size: .86rem }
   h1 { margin-block: 24px 14px; font-size: clamp(2.15rem, 10vw, 3.1rem) }
   aside { font-size: .875rem; padding-left: 12px; line-height: 1.5 }
-  .archive { margin: 8px 0; font-size: .9rem }
+  ol { margin-top: 20px }
   .project {
     grid-template-columns: 64px 1fr 17px;
     grid-template-areas: "art title arrow" "art date ." "summary summary summary";
@@ -103,80 +101,52 @@ footer a { width: fit-content }
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
 <header>
-  <a class="brand" href="/" aria-label="pwai.dev home"><img width="28" height="28" alt="" src="/assets/favicon.svg">pwai.dev</a>
+  <a class="brand" href="/" aria-label="px8.org home"><img width="28" height="28" alt="" src="/assets/favicon.svg">px8.org</a>
   <span class="author">Pete Wai</span>
-  <a class="github" href="https://github.com/pete-wai">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+  <a class="github" href="https://github.com/px8o">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
 </header>
 <main>
   <h1>Research projects</h1>
   <aside aria-label="About these sites">All sites in this collection are entirely AI-generated personal experiments, prototypes, or research projects. They are unofficial and do not represent any organization or government agency. Verify information against original sources.</aside>
-  <a class="archive" href="/fedramp-snapshots/">FedRAMP Marketplace snapshots, 2020–2026 <span aria-hidden="true">→</span></a>
   <ol id="projects" role="list" aria-label="Projects, newest first" tabindex="-1">
-<li data-project="frdocs">
+<li data-project="pdftoweb">
   <article class="project">
-    <img src="/assets/images/frdocs-4bb81bf0a2c8.svg" width="112" height="112" alt="" loading="eager" fetchpriority="high" decoding="async">
-    <h2><a href="https://pwai.dev/frdocs/">FR Docs</a></h2>
-    <p>Browse five FedRAMP sites with shared navigation, from the 2026 rules and migration guides to legacy documents and careers.</p>
-    <time datetime="2026-12-20T01:58:33Z">Dec 19, 2026</time>
-    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
-  </article>
-</li>
-<li data-project="fedramp-community">
-  <article class="project">
-    <img src="/assets/images/fedramp-community-cd29ab048dd1.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
-    <h2><a href="https://pwai.dev/fedramp-community/">FedRAMP Community Lab</a></h2>
-    <p>Try ten designs for following FedRAMP updates and compare how each helps newcomers and returning readers.</p>
-    <time datetime="2026-12-20T01:53:04Z">Dec 19, 2026</time>
-    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
-  </article>
-</li>
-<li data-project="farmbill">
-  <article class="project">
-    <img src="/assets/images/farmbill-cafac5ed8e28.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
-    <h2><a href="https://pwai.dev/farmbill/">Farm Bill 2026 — Conservation</a></h2>
-    <p>Read the conservation title with proposed changes from H.R. 11270 highlighted and linked to the text before the Senate.</p>
-    <time datetime="2026-12-18T00:09:43Z">Dec 17, 2026</time>
+    <img src="/assets/images/pdftoweb-e1c608124361.svg" width="112" height="112" alt="" loading="eager" fetchpriority="high" decoding="async">
+    <h2><a href="https://px8.org/pdftoweb/">PDFtoWeb</a></h2>
+    <p>Public reports converted into readable web editions, with searchable text, tables, footnotes, and original PDFs.</p>
+    <time datetime="2026-12-27T17:52:34Z">Dec 27, 2026</time>
     <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
   </article>
 </li>
 <li data-project="inforegs-web">
   <article class="project">
     <img src="/assets/images/inforegs-web-384880a28a0e.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
-    <h2><a href="https://pwai.dev/inforegs-web/">InfoRegs</a></h2>
+    <h2><a href="https://px8.org/inforegs-web/">InfoRegs</a></h2>
     <p>Compare three federal web service routes or explore all seven phases of the Risk Management Framework for a standalone system.</p>
-    <time datetime="2026-12-13T23:59:41Z">Dec 13, 2026</time>
+    <time datetime="2026-12-27T17:52:21Z">Dec 27, 2026</time>
     <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
   </article>
 </li>
-<li data-project="fr-lookback">
+<li data-project="farmbill">
   <article class="project">
-    <img src="/assets/images/fr-lookback-b8ff16fa29af.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
-    <h2><a href="https://pwai.dev/fr-lookback/">What people wanted FedRAMP to change</a></h2>
-    <p>Read 62 dated statements about FedRAMP from 2010 through 2023, with the changes speakers sought and links to hearings, audits and firsthand accounts.</p>
-    <time datetime="2026-12-12T18:52:09Z">Dec 12, 2026</time>
+    <img src="/assets/images/farmbill-cafac5ed8e28.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
+    <h2><a href="https://px8.org/farmbill/">Farm Bill 2026 — Conservation</a></h2>
+    <p>Read the conservation title with proposed changes from H.R. 11270 highlighted and linked to the text before the Senate.</p>
+    <time datetime="2026-12-27T17:51:27Z">Dec 27, 2026</time>
     <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
   </article>
 </li>
 <li data-project="fr-rules">
   <article class="project">
     <img src="/assets/images/fr-rules-a1886bdf4187.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
-    <h2><a href="https://pwai.dev/fr-rules/">FR Rules</a></h2>
+    <h2><a href="https://px8.org/fr-rules/">FR Rules</a></h2>
     <p>Browse FedRAMP 20x and Rev5 rules by class, affected party, and rule force, with source notes beside each requirement.</p>
-    <time datetime="2026-12-01T20:27:22Z">Dec 1, 2026</time>
-    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
-  </article>
-</li>
-<li data-project="pdftoweb">
-  <article class="project">
-    <img src="/assets/images/pdftoweb-e1c608124361.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
-    <h2><a href="https://pwai.dev/pdftoweb/">PDFtoWeb</a></h2>
-    <p>Public reports converted into readable web editions, with searchable text, tables, footnotes, and original PDFs.</p>
-    <time datetime="2026-11-28T01:54:12Z">Nov 27, 2026</time>
+    <time datetime="2026-12-25T20:19:04Z">Dec 25, 2026</time>
     <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
   </article>
 </li>
   </ol>
 </main>
-<footer><a href="https://github.com/pete-wai/pete-wai.github.io">Catalog source</a></footer>
+<footer><a href="https://github.com/px8o/px8o.github.io">Catalog source</a></footer>
 </body>
 </html>

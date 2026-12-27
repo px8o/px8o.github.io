@@ -4,9 +4,9 @@ import {resolve, extname} from 'node:path';
 const root = resolve('.');
 const types = {
   '.html': 'text/html; charset=utf-8', '.webp': 'image/webp', '.svg': 'image/svg+xml',
-  '.css': 'text/css', '.csv': 'text/csv; charset=utf-8'
+  '.css': 'text/css'
 };
-const pages = new Set(['/index.html', '/fedramp-snapshots/index.html', '/fedramp-snapshots/summary.csv']);
+const pages = new Set(['/index.html', '/class-a/index.html']);
 createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);

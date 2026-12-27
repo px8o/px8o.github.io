@@ -54,6 +54,6 @@ if (process.argv.includes('--discovery')) {
 if (process.argv.includes('--live')) for (const p of projects) {
   const r = await fetch(p.url);
   await r.body?.cancel();
-  assert(r.ok && new URL(r.url).origin === 'https://pwai.dev', `${p.url}: ${r.status}`);
+  assert(r.ok && r.url === p.url, `${p.url}: ${r.status} at ${r.url}`);
 }
 console.log(`PASS: ${projects.length} projects, order, assets, generated HTML. Mobile estimate ${budget} bytes.`);
