@@ -21,7 +21,11 @@ assert.deepEqual([...html.matchAll(/<h2><a href="([^"]+)"/g)].map(m => m[1]), so
 assert.equal(html.match(/fetchpriority="high"/g)?.length, 1);
 execFileSync(process.execPath, ['scripts/build.mjs', '--check'], {stdio: 'inherit'});
 
-let budget = Buffer.byteLength(html) + (await stat('assets/favicon.svg')).size;
+const skyline = await sharp('assets/px8.avif').metadata();
+assert.equal(skyline.compression, 'av1');
+assert(html.includes(`src="/assets/px8.avif" width="${skyline.width}" height="${skyline.height}" alt=""`));
+let budget = Buffer.byteLength(html) + (await stat('assets/favicon.svg')).size
+  + (await stat('assets/px8.avif')).size;
 for (const [i, p] of sorted(projects).entries()) {
   const {asset, source} = await illustration(p);
   assert.deepEqual(images[p.slug], asset);

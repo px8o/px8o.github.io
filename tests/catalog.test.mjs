@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {validate,sorted,escape} from '../scripts/catalog.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {validate,sorted,escape,disclaimer} from '../scripts/catalog.mjs';
 import {successfulPublication} from '../scripts/deployments.mjs';
 const projects=JSON.parse(readFileSync('data/catalog.json'));
 test('publication ordering uses exact timestamps, then title, without mutating input',()=>{const values=[{title:'Z',publishedAt:'2026-01-01T00:00:00Z'},{title:'B',publishedAt:'2026-02-01T00:00:00Z'},{title:'A',publishedAt:'2026-02-01T00:00:00Z'}];assert.deepEqual(sorted(values).map(p=>p.title),['A','B','Z']);assert.equal(values[0].title,'Z');});
@@ -31,9 +31,11 @@ test('reject a screenshot or another project’s drawing in the illustration slo
   }
 });
 
-test('the index goes directly from the disclaimer to the list of projects', () => {
+test('the full disclaimer precedes the project index and its current count', () => {
   const html = readFileSync('index.html', 'utf8');
-  assert.match(html, /<\/aside>\s*<ol id="projects"/);
+  const intro = html.indexOf(disclaimer);
+  const label = html.indexOf('Project index <span class="count">[' + String(projects.length).padStart(2, '0') + ']');
+  assert(intro > 0 && intro < label && label < html.indexOf('<ol id="projects"'));
   assert.doesNotMatch(html, /fedramp-snapshots|Marketplace snapshots|\.archive\b/i);
 });
 
@@ -59,4 +61,12 @@ test('reject misdirected project links even with matching capture or evidence UR
   const repository = `another-owner/${p.slug}`;
   const evidenceUrl = `https://api.github.com/repos/${repository}/deployments/${p.deploymentId}/statuses`;
   assert.throws(() => validate([{...p, repository, evidenceUrl}]));
+});
+
+test('the masthead uses the domain and local artwork without an external embed', () => {
+  const html = readFileSync('index.html', 'utf8');
+  assert(html.includes('<title>px8.org · Project index</title>'));
+  assert(html.includes('<span class="visually-hidden">px8.org</span>'));
+  assert.match(html, /<header>\s*<img [^>]*src="\/assets\/px8\.avif"/);
+  assert.doesNotMatch(html, /<(script|iframe|object|embed)\b|@import\b|\bsrc="(?!\/assets\/)/i);
 });

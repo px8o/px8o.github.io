@@ -1,22 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <style>
-    svg { color:#282521; --paper:#fbf7ee; --rust:#c34a27 }
-    @media (prefers-color-scheme:dark) { svg { color:#f6ebd7; --paper:#24221f; --rust:#fa8055 } }
-  </style>
-  <g fill="var(--paper)" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="90" cy="35" r="19" fill="var(--rust)"/>
-    <path d="M8 75Q48 34 119 66L115 84Q58 54 8 81Z"/>
-    <path d="M8 76Q59 54 119 61L115 82Q64 63 8 86Z"/>
-    <path d="M8 78Q68 60 116 74L113 89Q47 69 8 86Z"/>
-    <path d="M8 78Q65 69 115 88L100 102Q58 78 8 85Z"/>
-    <path d="M8 80Q58 74 104 99L85 110Q49 84 11 86Z"/>
-    <path d="M9 81Q50 80 88 109L63 116Q33 89 12 88Z"/>
-    <path d="M12 85Q35 86 67 115L43 112Q27 98 18 96Z"/>
-    <path d="M20 90Q31 94 50 111M69 64q23-9 45-9M86 75l29 6m-50 2q12 3 30 13" fill="none" stroke-width="1.8"/>
-    <path d="M40 102Q47 64 31 23" fill="none" stroke-width="3.2"/>
-    <path d="M42 78Q22 76 14 49q24 9 28 29Zm0-8q-2-25 19-35-2 21-19 35Z" fill="currentColor"/>
-    <path d="M38 63Q22 58 20 38q18 5 18 25Zm0-9q-4-17 12-31 3 22-12 31Z"/>
-    <path d="M35 46Q17 40 16 23q18 6 19 23Zm0-7q-4-16 8-26 5 17-8 26Z"/>
-    <path d="M32 30Q20 21 25 6q13 10 7 24Z"/>
+  <g stroke="#72e6ee" stroke-linejoin="round" stroke-width="2.5" fill="#0c242b">
+    <circle cx="88" cy="44" r="26" stroke="none" fill="#ff713f"/>
+    <path d="M59 43h58m-58 6h58m-58 7h58" stroke="#10222a" stroke-width="3"/>
+    <path stroke="#478e9a" d="m13 80 58-29 48 17-39 39Z"/>
+    <path d="m6 79 55-21 61 17-56 42Z"/>
+    <path fill="none" d="m18 87 54-26m-44 33 55-30M41 102l54-35m-42 43 54-39M30 70l59 30M47 64l60 23"/>
+    <path stroke-width="3" fill="none" d="M45 92Q50 56 33 14"/>
+    <path d="M45 80Q22 74 16 55q21 4 29 25Zm0-10q-3-18 17-31-1 23-17 31ZM42 60Q19 54 15 36q21 6 27 24Zm-1-10Q37 31 55 20q0 21-14 30ZM36 41Q18 37 11 18q20 4 25 23Zm-1-11Q21 18 28 5q12 9 7 25Z"/>
+    <path fill="none" stroke="#478e9a" stroke-width="1.6" d="M9 99l37 22m59-16 13-10M63 34H51m51-17h15"/>
   </g>
 </svg>

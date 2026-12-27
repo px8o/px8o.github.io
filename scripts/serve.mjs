@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {resolve, extname} from 'node:path';
 const root = resolve('.');
 const types = {
-  '.html': 'text/html; charset=utf-8', '.webp': 'image/webp', '.svg': 'image/svg+xml',
+  '.html': 'text/html; charset=utf-8', '.avif': 'image/avif', '.svg': 'image/svg+xml',
   '.css': 'text/css'
 };
 const pages = new Set(['/index.html', '/class-a/index.html']);

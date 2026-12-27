@@ -1,26 +1,26 @@
 {
   "farmbill": {
-    "path": "assets/images/farmbill-cafac5ed8e28.svg",
+    "path": "assets/images/farmbill-2bec0a82b05e.svg",
     "width": 112,
     "height": 112,
-    "bytes": 1275
+    "bytes": 870
   },
   "fr-rules": {
-    "path": "assets/images/fr-rules-a1886bdf4187.svg",
+    "path": "assets/images/fr-rules-a604deba9eef.svg",
     "width": 112,
     "height": 112,
-    "bytes": 1256
+    "bytes": 940
   },
   "inforegs-web": {
-    "path": "assets/images/inforegs-web-384880a28a0e.svg",
+    "path": "assets/images/inforegs-web-331f7a1e5b96.svg",
     "width": 112,
     "height": 112,
-    "bytes": 1529
+    "bytes": 1084
   },
   "pdftoweb": {
-    "path": "assets/images/pdftoweb-e1c608124361.svg",
+    "path": "assets/images/pdftoweb-368d7205043a.svg",
     "width": 112,
     "height": 112,
-    "bytes": 1333
+    "bytes": 973
   }
 }

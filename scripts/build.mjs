@@ -14,7 +14,7 @@ const entries = sorted(projects).map((p, i) => {
   const loading = i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
   return `<li data-project="${e(p.slug)}">
   <article class="project">
-    <img src="/${e(path)}" width="${width}" height="${height}" alt="" ${loading} decoding="async">
+    <div class="drawing"><img src="/${e(path)}" width="${width}" height="${height}" alt="" ${loading} decoding="async"></div>
     <h2><a href="${e(p.url)}">${e(p.title)}</a></h2>
     <p>${e(p.description)}</p>
     <time datetime="${e(p.publishedAt)}">${date.format(new Date(p.publishedAt))}</time>
@@ -26,9 +26,9 @@ const entries = sorted(projects).map((p, i) => {
 let html = await readFile('templates/page.html', 'utf8');
 const fields = {
   CSS: await readFile('templates/style.css', 'utf8'), DISCLAIMER: e(disclaimer), ENTRIES: entries,
-  DOMAIN: e(domain), OWNER: e(owner)
+  DOMAIN: e(domain), OWNER: e(owner), COUNT: String(projects.length).padStart(2, '0')
 };
-html = html.replace(/{{(CSS|DISCLAIMER|ENTRIES|DOMAIN|OWNER)}}/g, (_, key) => fields[key]);
+html = html.replace(/{{(CSS|DISCLAIMER|ENTRIES|DOMAIN|OWNER|COUNT)}}/g, (_, key) => fields[key]);
 if (process.argv.includes('--check')) {
   if (html !== await readFile('index.html', 'utf8')) throw Error('Generated HTML is stale');
   console.log('Generated HTML is current');

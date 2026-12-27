@@ -1,14 +1,14 @@
 {
   "mode": "Original hand-authored SVG",
-  "shared": "Square editorial ink drawing on a transparent canvas. Bold angled forms, crisp silhouettes, restrained line work and one rust focal point. Use the paper color for negative space. Draw at 128 units, review at 64 and 112 CSS pixels in both themes. No embedded fonts, text, external resources or scripts.",
+  "shared": "Technical drawings on a transparent square canvas. Use angled geometry, cyan edges, deep teal shadows and a small safety-orange accent against the dark grid. Draw at 128 units and review at 64 and 112 CSS pixels. No lettering, external resources or scripts.",
   "palette": {
-    "light": ["#282521", "#fbf7ee", "#c34a27"],
-    "dark": ["#f6ebd7", "#24221f", "#fa8055"]
+    "light": ["#72e6ee", "#0b151a", "#ff713f"],
+    "dark": ["#72e6ee", "#060c10", "#ff713f"]
   },
   "subjects": {
-    "farmbill": "A head of wheat above curved field rows and a rust setting sun.",
-    "fr-rules": "A clothbound reference book with a compass rose and a rust ribbon bookmark.",
-    "inforegs-web": "Three folded documents in orbit, linked through one rust junction.",
-    "pdftoweb": "A printed page becoming a browser window with a rust title bar and an oversized cursor."
+    "farmbill": "A head of wheat above a gridded field and a striped orange sunset.",
+    "fr-rules": "A bound reference book with a compass rose and an orange bookmark.",
+    "inforegs-web": "Three document stacks linked through a central orange junction.",
+    "pdftoweb": "A printed page becoming a browser window with an orange cursor."
   }
 }

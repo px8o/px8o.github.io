@@ -3,115 +3,249 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="Pete Wai’s independent research projects on federal information policy, cloud security and public records.">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Explore the px8.org project index. Independent research and experiments with federal policy, cloud security and public records.">
 <link rel="canonical" href="https://px8.org/">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf7ee">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#24221f">
-<title>Research projects by Pete Wai · px8.org</title>
+<meta name="theme-color" content="#070e12">
+<title>px8.org · Project index</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <style>
 :root {
-  color-scheme: light dark;
-  --paper: #fbf7ee;
-  --ink: #282521;
-  --body: #48443d;
-  --muted: #665f56;
-  --line: #d7cfc0;
-  --accent: #a63816;
-  --serif: Georgia, "Times New Roman", serif;
+  color-scheme: dark;
+  --ground: #0b151a;
+  --text: #f2f8f8;
+  --body: #bfd0d6;
+  --line: #2c4148;
+  --accent: #ff713f;
+  --signal: #72dfe8;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  background: var(--ground);
+  color: var(--text);
   font-family: system-ui, sans-serif;
-  color: var(--ink);
-  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #24221f;
-    --ink: #f6ebd7;
-    --body: #e1d9ca;
-    --muted: #c4bba9;
-    --line: #534e45;
-    --accent: #fa8055;
+    --ground: #060c10;
+    --text: #e7f1f3;
+    --body: #afc2c9;
+    --line: #22353c;
+    --signal: #68d5e1;
   }
 }
 * { box-sizing: border-box }
-body { width: min(920px, 100% - 80px); margin: auto; overflow-wrap: anywhere }
-a { color: inherit; text-decoration: none; text-underline-offset: .2em }
-a:hover, a:focus-visible { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px }
-.skip { position: absolute; top: 8px; padding: 12px; background: var(--paper); transform: translateY(-150%); z-index: 1 }
+body, h1, h2, ol, p { margin: 0 }
+body { overflow-wrap: anywhere }
+::selection { color: #081013; background: var(--signal) }
+a { color: inherit; text-decoration: none }
+a:hover, a:focus-visible { color: var(--accent) }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 4px }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.skip { position: absolute; z-index: 2; top: 10px; left: 10px; padding: 12px; background: var(--ground); transform: translateY(-150%) }
 .skip:focus { transform: none }
-header, header a, footer a { display: flex; align-items: center; min-height: 44px }
-header { flex-wrap: wrap; gap: 4px 20px; padding: 17px 0; border-bottom: 1px solid var(--ink) }
-.brand { gap: 10px; font-size: 1.42rem; letter-spacing: -.055em; font-weight: 720 }
-.author { color: var(--muted); padding-left: 20px; border-left: 1px solid var(--line); font-size: .95rem }
-.github { margin-left: auto; gap: 6px; font-weight: 550; font-size: .92rem }
-.arrow { width: 20px; fill: none; stroke: currentColor; stroke-width: 2; color: var(--accent) }
-.github .arrow { width: 14px }
-h1, h2 { font-family: var(--serif); font-weight: 400; margin: 0 }
-h1 { margin-block: 36px 18px; font-size: clamp(2.2rem, 6vw, 4.1rem); line-height: 1.06; letter-spacing: -.05em }
-aside { max-width: 86ch; padding-left: 16px; border-left: 3px solid var(--accent); color: var(--body); font-size: .92rem; line-height: 1.55 }
-ol { margin: 24px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink) }
-li { border-bottom: 1px solid var(--line) }
+.wrap { width: min(1096px, 84%); margin-inline: auto }
+
+header {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  background: #02090c;
+  border-bottom: 1px solid #36525c;
+}
+.skyline, header::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  object-fit: cover;
+  object-position: 63% 34%;
+}
+header::before {
+  content: "";
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #01090eb3 0%, #01090ed9 14%, #01090ea8 38%, #01090e88 49%, transparent 60%),
+    linear-gradient(0deg, #020a1099, transparent 22%);
+}
+header .wrap { padding-block: clamp(52px, 6.2vw, 100px) }
+h1 { width: min(48%, 516px); color: #f2f7f5 }
+h1 a, .wordmark { display: block; width: 100% }
+h1 a:is(:hover, :focus-visible) { color: #fff }
+.intro {
+  margin-top: 1.5rem;
+  max-width: min(48%, 54ch);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #d1dee1;
+  text-wrap: pretty;
+  text-shadow: 0 1px 4px #020507;
+}
+.index-bar, .index-label, .github, footer, footer a {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.index-bar, footer { justify-content: space-between; gap: 0 16px }
+.index-bar { padding-block: 23px 16px }
+.index-label {
+  font: 700 1.125rem/1.5 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  gap: 12px;
+}
+.slashes {
+  width: 1.12em;
+  height: .92em;
+  margin-inline: .14em .08em;
+  transform: skew(-24deg);
+  background: repeating-linear-gradient(90deg, var(--accent) 0 20%, transparent 20% 40%);
+}
+.count { color: var(--signal); font-size: .78em; font-weight: 500; letter-spacing: .03em }
+.github, footer a {
+  min-height: 44px;
+  gap: 9px;
+  font: 600 .875rem/1.5 var(--mono);
+}
+.arrow { stroke: currentColor; fill: none; stroke-width: 2; color: var(--accent) }
+ol { padding: 0; list-style: none; border-block: 1px solid var(--line); container-type: inline-size }
+li + li { border-top: 1px solid var(--line) }
 .project {
-  position: relative; display: grid; align-content: center;
-  grid-template-columns: 112px 1fr auto 20px;
-  grid-template-areas: "art title date arrow" "art summary summary .";
-  gap: 8px 24px; padding: 24px 0;
+  position: relative;
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr) auto 26px;
+  grid-template-areas: "art title date arrow" "art summary date arrow";
+  align-items: center;
+  gap: 6px 32px;
+  padding: 26px 0;
 }
-.project img { grid-area: art; align-self: center; width: 100%; height: auto }
-h2 { grid-area: title; align-self: center; font-size: clamp(1.55rem, 3vw, 2rem); line-height: 1.12; letter-spacing: -.035em; text-wrap: balance }
+.drawing {
+  grid-area: art;
+  position: relative;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(90deg, #59cfdf0d 1px, transparent 1px) center / 16px 16px,
+    linear-gradient(#59cfdf0d 1px, transparent 1px) center / 16px 16px,
+    radial-gradient(ellipse, #12405080, #0a171c4d);
+}
+.drawing::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #48828a;
+  --cut: 9px;
+  mask: linear-gradient(90deg, black var(--cut), transparent 0 calc(100% - var(--cut)), black 0),
+        linear-gradient(black var(--cut), transparent 0 calc(100% - var(--cut)), black 0);
+  mask-composite: intersect;
+}
+.drawing img { display: block; width: 82%; height: auto }
+h2 { grid-area: title; align-self: end; font-size: clamp(1.6rem, 2.2vw, 1.95rem); font-weight: 650; letter-spacing: -.035em; line-height: 1.16; text-wrap: balance }
 h2 a::after { content: ""; position: absolute; inset: 0 }
-.project:focus-within { outline: 3px solid var(--accent); outline-offset: 4px }
+.project:focus-within { outline: 2px solid var(--signal); outline-offset: 5px }
 h2 a:focus-visible { outline: none }
-.project p { grid-area: summary; max-width: 66ch; margin: 0; color: var(--body); line-height: 1.55; text-wrap: pretty }
-time { grid-area: date; align-self: center; font-size: .86rem; font-variant-numeric: tabular-nums; color: var(--muted) }
-.project .arrow { grid-area: arrow; align-self: center }
-footer { padding-block: 10px 24px; color: var(--muted); font-size: .875rem }
-footer a { width: fit-content }
-@media (max-width: 820px) {
-  body { width: calc(100% - 40px) }
-  header { gap: 3px 12px; padding: 9px 0 }
-  .brand { gap: 7px; font-size: 1.18rem }
-  .brand img { width: 22px; height: 22px }
-  .author { padding-left: 12px; font-size: .85rem }
-  .github { font-size: .86rem }
-  h1 { margin-block: 24px 14px; font-size: clamp(2.15rem, 10vw, 3.1rem) }
-  aside { font-size: .875rem; padding-left: 12px; line-height: 1.5 }
-  ol { margin-top: 20px }
-  .project {
-    grid-template-columns: 64px 1fr 17px;
-    grid-template-areas: "art title arrow" "art date ." "summary summary summary";
-    gap: 5px 14px; padding: 20px 0;
-  }
-  h2 { align-self: end; font-size: 1.55rem }
-  .project .arrow { width: 17px }
-  time { align-self: start; font-size: .82rem }
-  .project p { margin-top: 5px }
+.project p { grid-area: summary; max-width: 66ch; align-self: start; color: var(--body); line-height: 1.55; text-wrap: pretty }
+time { grid-area: date; color: var(--signal); font: .855rem/1.45 var(--mono); text-transform: uppercase; letter-spacing: .055em }
+.project .arrow { grid-area: arrow; width: 100%; stroke-width: 1.7 }
+.project:is(:hover, :focus-within) h2 { color: var(--accent) }
+.project:is(:hover, :focus-within) .drawing::before { border-color: var(--signal) }
+footer { padding-block: 18px 28px; color: var(--body) }
+footer a { font-weight: 400; font-size: .825rem }
+footer span { color: var(--accent); font-size: 1.2em }
+@media (prefers-reduced-motion: no-preference) {
+  .arrow, h2, .drawing::before { transition: transform .18s ease-out, color .18s, border-color .18s }
+  .project:is(:hover, :focus-within) .arrow { transform: translate(3px,-3px) }
 }
-/* Give the title the full line on narrow screens and with enlarged text. */
-#projects { container-type: inline-size }
+@media (max-width: 1000px) {
+  .wrap { width: 89% }
+  header .wrap { padding-block: 48px }
+  .intro { max-width: 53%; font-size: .9375rem }
+  .project { column-gap: 24px }
+}
+@container (width < 52rem) {
+  .project {
+    grid-template-columns: 84px 1fr 22px;
+    grid-template-areas: "art title arrow" "art date arrow" "art summary .";
+    gap: 8px 20px;
+    padding: 22px 0;
+  }
+}
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 40px) }
+  header { --offset: clamp(105px, 33vw, 172px) }
+  header .wrap { padding-block: var(--offset) 23px }
+  h1 { width: 65%; max-width: 325px }
+  .skyline { height: calc(var(--offset) + 190px); object-position: 67% top }
+  header::before {
+    background:
+      linear-gradient(transparent calc(var(--offset) - 36px), #030b10cb calc(var(--offset) + 66px), #030b10 calc(var(--offset) + 169px)),
+      linear-gradient(90deg, #020b11bb, transparent 75%);
+  }
+  .intro { max-width: 58ch; font-size: .875rem; margin-top: 16px; line-height: 1.5 }
+  .index-bar { padding: 10px 0; column-gap: 8px }
+  .index-label { font-size: .9rem; gap: 8px; letter-spacing: .055em }
+  .github { font-size: .8125rem; gap: 6px }
+}
+@media (max-width: 350px) {
+  .github .arrow { display: none }
+}
+@container (width < 39rem) {
+  .project {
+    grid-template-columns: 64px 1fr 20px;
+    grid-template-areas: "art title arrow" "art date arrow" "summary summary summary";
+    gap: 6px 16px;
+    padding: 20px 0;
+  }
+  h2 { font-size: 1.45rem }
+  time { align-self: start; font-size: .75rem }
+  .project p { margin-top: 5px; font-size: .9375rem }
+}
 @container (width < 19rem) {
-  .project { grid-template-areas: "art date arrow" "title title title" "summary summary summary"; gap: 8px 12px }
+  .project { grid-template-areas: "art date arrow" "title title title" "summary summary summary"; gap: 10px }
   time { align-self: center }
   .project p { margin: 0 }
 }
 </style>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#projects">Skip to projects</a>
 <header>
-  <a class="brand" href="/" aria-label="px8.org home"><img width="28" height="28" alt="" src="/assets/favicon.svg">px8.org</a>
-  <span class="author">Pete Wai</span>
-  <a class="github" href="https://github.com/px8o">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+  <img class="skyline" src="/assets/px8.avif" width="1728" height="576" alt="">
+  <div class="wrap">
+    <h1>
+      <a href="/" aria-label="px8.org home">
+        <span class="visually-hidden">px8.org</span>
+        <svg class="wordmark" aria-hidden="true" viewBox="0 0 486 108" fill="currentColor" fill-rule="evenodd">
+          <g transform="translate(21 4) skewX(-12)">
+            <path d="M0 0h81l15 15v40L82 69H30v31H0Zm30 23v23h32l4-4V27l-4-4Z"/>
+            <path d="M93 0h36l21 28 21-28h34l-38 49 40 51h-37l-22-29-22 29H91l40-51Z"/>
+            <path d="M220 0h72l14 14v25l-12 11 12 10v26l-14 14h-72l-14-14V60l12-10-12-11V14Zm15 22v17h42V22Zm0 39v17h42V61Z"/>
+            <g fill="#ff652e">
+              <path d="M317 86h14v14h-14zM344 55h28l7 7v31l-7 7h-28l-7-7V62Zm6 11v23h16V66Z"/>
+              <path d="M386 55h35l7 7v16l-7 7 10 15h-15l-9-14h-8v14h-13Zm13 11v10h16V66Z"/>
+              <path d="M441 55h33v11h-27v23h15v-6h-9V73h22v20l-7 7h-27l-7-7V62Z"/>
+            </g>
+          </g>
+        </svg>
+      </a>
+    </h1>
+    <aside class="intro" aria-label="About these sites">All sites in this collection are entirely AI-generated personal experiments, prototypes, or research projects. They are unofficial and do not represent any organization or government agency. Verify information against original sources.</aside>
+  </div>
 </header>
-<main>
-  <h1>Research projects</h1>
-  <aside aria-label="About these sites">All sites in this collection are entirely AI-generated personal experiments, prototypes, or research projects. They are unofficial and do not represent any organization or government agency. Verify information against original sources.</aside>
+<main class="wrap">
+  <div class="index-bar">
+    <div class="index-label"><span class="slashes" aria-hidden="true"></span>Project index <span class="count">[04]</span></div>
+    <a class="github" href="https://github.com/px8o">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .6a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.3-1.4-1.7-1.4-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.3.8-1.5-2.7-.3-5.5-1.3-5.5-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a12 12 0 0 1 6 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.9.2 3.2.8.8 1.2 1.8 1.2 3.1 0 4.5-2.8 5.5-5.5 5.8.5.4.8 1.1.8 2.2v3c0 .4.2.7.8.6A11.6 11.6 0 0 0 12 .6"/></svg>
+      GitHub <svg class="arrow" width="13" height="13" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
+    </a>
+  </div>
   <ol id="projects" role="list" aria-label="Projects, newest first" tabindex="-1">
 <li data-project="pdftoweb">
   <article class="project">
-    <img src="/assets/images/pdftoweb-e1c608124361.svg" width="112" height="112" alt="" loading="eager" fetchpriority="high" decoding="async">
+    <div class="drawing"><img src="/assets/images/pdftoweb-368d7205043a.svg" width="112" height="112" alt="" loading="eager" fetchpriority="high" decoding="async"></div>
     <h2><a href="https://px8.org/pdftoweb/">PDFtoWeb</a></h2>
     <p>Public reports converted into readable web editions, with searchable text, tables, footnotes, and original PDFs.</p>
     <time datetime="2026-12-27T17:52:34Z">Dec 27, 2026</time>
@@ -120,7 +254,7 @@ footer a { width: fit-content }
 </li>
 <li data-project="inforegs-web">
   <article class="project">
-    <img src="/assets/images/inforegs-web-384880a28a0e.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
+    <div class="drawing"><img src="/assets/images/inforegs-web-331f7a1e5b96.svg" width="112" height="112" alt="" loading="lazy" decoding="async"></div>
     <h2><a href="https://px8.org/inforegs-web/">InfoRegs</a></h2>
     <p>Compare three federal web service routes or explore all seven phases of the Risk Management Framework for a standalone system.</p>
     <time datetime="2026-12-27T17:52:21Z">Dec 27, 2026</time>
@@ -129,7 +263,7 @@ footer a { width: fit-content }
 </li>
 <li data-project="farmbill">
   <article class="project">
-    <img src="/assets/images/farmbill-cafac5ed8e28.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
+    <div class="drawing"><img src="/assets/images/farmbill-2bec0a82b05e.svg" width="112" height="112" alt="" loading="lazy" decoding="async"></div>
     <h2><a href="https://px8.org/farmbill/">Farm Bill 2026 — Conservation</a></h2>
     <p>Read the conservation title with proposed changes from H.R. 11270 highlighted and linked to the text before the Senate.</p>
     <time datetime="2026-12-27T17:51:27Z">Dec 27, 2026</time>
@@ -138,7 +272,7 @@ footer a { width: fit-content }
 </li>
 <li data-project="fr-rules">
   <article class="project">
-    <img src="/assets/images/fr-rules-a1886bdf4187.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
+    <div class="drawing"><img src="/assets/images/fr-rules-a604deba9eef.svg" width="112" height="112" alt="" loading="lazy" decoding="async"></div>
     <h2><a href="https://px8.org/fr-rules/">FR Rules</a></h2>
     <p>Browse FedRAMP 20x and Rev5 rules by class, affected party, and rule force, with source notes beside each requirement.</p>
     <time datetime="2026-12-25T20:19:04Z">Dec 25, 2026</time>
@@ -147,6 +281,9 @@ footer a { width: fit-content }
 </li>
   </ol>
 </main>
-<footer><a href="https://github.com/px8o/px8o.github.io">Catalog source</a></footer>
+<footer class="wrap">
+  <a href="https://github.com/px8o/px8o.github.io">Catalog source <span aria-hidden="true">↗</span></a>
+  <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
 </body>
 </html>

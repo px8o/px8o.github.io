@@ -2,7 +2,7 @@
 
 ## Purpose and boundaries
 
-This repository is `px8o/px8o.github.io`, published at https://px8.org/. It catalogs Pete Wai's published personal projects. All sites are AI-generated, unofficial experiments, prototypes, or research. Preserve the full top-level disclaimer in `scripts/catalog.mjs`.
+This repository is `px8o/px8o.github.io`, published at https://px8.org/. It catalogs the personal projects published on px8.org. All sites are AI-generated, unofficial experiments, prototypes, or research. Preserve the full top-level disclaimer in `scripts/catalog.mjs`.
 
 Catalog maintenance authorizes changes to this repository only, including its normal Pages publication when requested. Do not edit sibling projects, change their hosting, register services, create schedules, change DNS, or add cross-repository credentials/triggers. Do not publish private repositories, source data, or unreviewed metadata. No subagents are required.
 
@@ -22,7 +22,8 @@ Use [px8-editorial](.agents/skills/px8-editorial/SKILL.md) by default for px8.or
 | `data/art-direction.json` | Shared SVG style, palette and per-project subjects. |
 | `sources/illustrations/<slug>.svg` | Authored square SVG drawing. |
 | `sources/screenshots/<slug>.jpg` | Authentic 1280 × 800 browser screenshot; the browser currently returns JPEG bytes. |
-| `templates/page.html`, `templates/style.css` | Authored layout and styling. |
+| `templates/page.html`, `templates/style.css` | Authored layout, inline wordmark and styling. |
+| `assets/px8.avif`, `assets/favicon.svg` | Local masthead and site icon. |
 | `scripts/site.mjs`, `CNAME` | GitHub owner and shared site domain for generation, validation and discovery. |
 | `scripts/catalog.mjs` | Validation, sorting, escaping, disclaimer, and allowed project types. |
 | `scripts/discover.mjs` | Read-only GitHub inventory and publication evidence; writes `output/discovery.json`. |
@@ -32,7 +33,7 @@ Use [px8-editorial](.agents/skills/px8-editorial/SKILL.md) by default for px8.or
 | `maintenance/` | Durable concise release/check records and discovery snapshots. |
 | `output/` | Ignored temporary evidence: screenshots, performance reports, discovery. |
 
-Never hand-edit generated HTML, image manifests, or hashed images. Do not alter screenshots with AI or paint over content. Source originals are committed for portability; the public page references only hashed project drawings. Keep credentials out of all files and logs.
+Never hand-edit generated HTML, image manifests, or hashed images. Do not alter screenshots with AI or paint over content. Source originals are committed for portability; project rows use only hashed SVG drawings. Keep credentials out of all files and logs.
 
 ## Setup and normal commands
 
@@ -170,7 +171,7 @@ Restore viewport and emulated media/script settings at the end. Complete the CUA
 
 `npm run images` validates all source drawings before copying the exact bytes to `assets/images/` with a 12-character SHA-256 prefix in the filename. The manifest records size and display dimensions. Only remove obsolete delivery files after checking the rebuilt manifest and HTML. The checker flags unreferenced drawings and screenshots.
 
-The HTML, favicon and first four SVG drawings together must stay below 100,000 bytes. Each drawing must be below 80,000 bytes. Use explicit dimensions and decorative empty alt text. Only the first project image gets eager high-priority loading. Keep a single title link per project spanning the row.
+The HTML, masthead, favicon and first four SVG drawings together must stay below 100,000 bytes. Each drawing must be below 80,000 bytes. Use explicit dimensions and decorative empty alt text. Only the first project image gets eager high-priority loading. Keep a single title link per project spanning the row.
 
 Run images and build twice and compare checksums to prove determinism. Build uses no current timestamp or network data. `npm run check` checks static structure, sort order, output freshness, image dimensions/sizes, local paths, and transfer budget. `--discovery` additionally requires exact coverage and matching published revisions. Check failures must be resolved or reported, not skipped.
 
