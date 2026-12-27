@@ -1,0 +1,9 @@
+# Site information and reporting
+
+Added a visible description to the homepage, About, Contact and Privacy pages, a public sitemap and robots.txt, and a private reporting address in .well-known/security.txt. The contact page distinguishes public issues from private vulnerability reports. Verified the index repository accepts both and the maintainer is subscribed. The reporting address is due for review before December 1, 2027.
+
+Discovery returned the five sites in [the existing snapshot](discovery-2026-12-27-v34.json) with identical deployment data and no issues. No project record, publication timestamp, illustration or source capture changed. Checked the published project links and 60 additional public reading pages. The sitemap contains 69 URLs including the four index pages. Search results, file downloads, fragments and query variations are excluded.
+
+Two image and site builds produced identical checksums. XML validation, discovery coverage, live project checks and 14 automated tests passed. Compared the four preview pages, three machine-readable files and seven images with the release files. The estimated first-view transfer is 81,710 bytes. Local mobile Lighthouse scored 100 for performance and 100 for accessibility with zero layout shift. Its back/forward cache diagnostic flagged the preview server’s no-store setting.
+
+Checked each page at 320, 360, 390, 768, 1024 and 1440 CSS pixels in both color preferences in the in-app browser. Fixed a mobile header overlap and reviewed the information pages again. Checked the full index, loaded drawings, phone titles, 200% text at 360 pixels, skip navigation, keyboard focus in both directions, a live library link and the index with scripts disabled. These were emulated checks. The reporting settings were checked without creating public issues or private reports.

@@ -35,6 +35,7 @@ a:hover, a:focus-visible { color: var(--accent) }
 
 header {
   position: relative;
+  overflow: clip;
   isolation: isolate;
   display: grid;
   align-items: center;
@@ -57,12 +58,22 @@ header::before {
     linear-gradient(90deg, #01090eb3 0%, #01090ed9 14%, #01090ea8 38%, #01090e88 49%, transparent 60%),
     linear-gradient(0deg, #020a1099, transparent 22%);
 }
-header .wrap { padding-block: clamp(52px, 6.2vw, 100px) }
-h1 { width: min(48%, 516px); color: #f2f7f5 }
-h1 a, .wordmark { display: block; width: 100% }
-h1 a:is(:hover, :focus-visible) { color: #fff }
+header .wrap { padding-block: clamp(42px, 5vw, 88px) }
+.brand { display: block; width: min(48%, 516px); color: #f2f7f5 }
+.wordmark { display: block; width: 100% }
+.brand:is(:hover, :focus-visible) { color: #fff }
+h1 {
+  margin-top: 1.35rem;
+  max-width: 52%;
+  color: var(--signal);
+  font-size: clamp(1.2rem, 1.8vw, 1.55rem);
+  letter-spacing: -.025em;
+  line-height: 1.2;
+  text-wrap: balance;
+  text-shadow: 0 1px 4px #020507;
+}
 .intro {
-  margin-top: 1.5rem;
+  margin-top: .7rem;
   max-width: min(48%, 54ch);
   font-size: 1rem;
   line-height: 1.6;
@@ -70,7 +81,7 @@ h1 a:is(:hover, :focus-visible) { color: #fff }
   text-wrap: pretty;
   text-shadow: 0 1px 4px #020507;
 }
-.index-bar, .index-label, .github, footer, footer a {
+.index-bar, .index-label, .github, footer, footer nav, .utility, footer a {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -140,8 +151,20 @@ time { grid-area: date; color: var(--signal); font: .855rem/1.45 var(--mono); te
 .project:is(:hover, :focus-within) h2 { color: var(--accent) }
 .project:is(:hover, :focus-within) .drawing::before { border-color: var(--signal) }
 footer { padding-block: 18px 28px; color: var(--body) }
+footer nav, .utility { gap: 0 24px }
 footer a { font-weight: 400; font-size: .825rem }
+footer [aria-current] { color: var(--signal) }
 footer span { color: var(--accent); font-size: 1.2em }
+.info .brand { width: min(32%, 230px) }
+.info h1 { font-size: clamp(2rem, 3.8vw, 3.25rem); color: var(--text) }
+.prose { max-width: 65ch; margin-inline: auto; padding-block: clamp(2rem, 4vw, 3.5rem) }
+.prose p { font-size: 1.0625rem; line-height: 1.7; color: var(--body) }
+.prose .lead { font-size: clamp(1.2rem, 2vw, 1.42rem); line-height: 1.5; color: var(--text) }
+.prose h2 { margin-block: 2.25rem .65rem; font-size: 1.45rem; letter-spacing: -.02em }
+.prose p + p { margin-top: 1rem }
+.prose a { color: var(--signal); text-decoration: underline; text-underline-offset: .2em }
+.prose a:is(:hover, :focus-visible) { color: var(--accent) }
+.info footer { border-top: 1px solid var(--line) }
 @media (prefers-reduced-motion: no-preference) {
   .arrow, h2, .drawing::before { transition: transform .18s ease-out, color .18s, border-color .18s }
   .project:is(:hover, :focus-within) .arrow { transform: translate(3px,-3px) }
@@ -164,14 +187,20 @@ footer span { color: var(--accent); font-size: 1.2em }
   .wrap { width: calc(100% - 40px) }
   header { --offset: clamp(105px, 33vw, 172px) }
   header .wrap { padding-block: var(--offset) 23px }
-  h1 { width: 65%; max-width: 325px }
+  .brand { width: 65%; max-width: 325px }
+  h1 { max-width: 100%; font-size: 1.125rem; margin-top: 1rem }
+  .info .brand { width: min(52%, 190px) }
+  .info h1 { margin-top: .7rem }
   .skyline { height: calc(var(--offset) + 190px); object-position: 67% top }
   header::before {
     background:
       linear-gradient(transparent calc(var(--offset) - 36px), #030b10cb calc(var(--offset) + 66px), #030b10 calc(var(--offset) + 169px)),
       linear-gradient(90deg, #020b11bb, transparent 75%);
   }
-  .intro { max-width: 58ch; font-size: .875rem; margin-top: 16px; line-height: 1.5 }
+  .intro { max-width: 58ch; font-size: .875rem; margin-top: 8px; line-height: 1.5 }
+  footer nav, .utility { width: 100%; column-gap: 16px }
+  .utility { justify-content: space-between }
+  .prose p { font-size: 1rem }
   .index-bar { padding: 10px 0; column-gap: 8px }
   .index-label { font-size: .9rem; gap: 8px; letter-spacing: .055em }
   .github { font-size: .8125rem; gap: 6px }
