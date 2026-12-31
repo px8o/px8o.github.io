@@ -81,6 +81,33 @@
     }
   },
   {
+    "repositoryId": 1518710437,
+    "repository": "px8o/pagefind-test",
+    "slug": "pagefind-test",
+    "url": "https://px8.org/pagefind-test/",
+    "deploymentId": 8972713941,
+    "deployedRevision": "4fda89138f17fb50e1e29224779d32e439870aea",
+    "publishedAt": "2026-12-30T23:59:14Z",
+    "evidenceUrl": "https://api.github.com/repos/px8o/pagefind-test/deployments/8972713941/statuses",
+    "title": "FedRAMP Rules Explorer",
+    "type": "Prototype",
+    "description": "Search the 2026 FedRAMP rules with Pagefind and compare what each certification class permits or requires.",
+    "illustration": "sources/illustrations/pagefind-test.svg",
+    "screenshot": {
+      "path": "sources/screenshots/pagefind-test.jpg",
+      "url": "https://px8.org/pagefind-test/",
+      "capturedAt": "2026-12-30T23:59:34.142Z",
+      "deployedRevision": "4fda89138f17fb50e1e29224779d32e439870aea",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "scrollY": 0,
+      "tool": "cua_repl in-app browser (tab.screenshot)",
+      "reviewed": true
+    }
+  },
+  {
     "repositoryId": 1437039476,
     "repository": "px8o/pdftoweb",
     "slug": "pdftoweb",
