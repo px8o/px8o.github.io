@@ -59,6 +59,9 @@
   <url><loc>https://px8.org/inforegs-web/rmf/prepare/</loc></url>
   <url><loc>https://px8.org/inforegs-web/rmf/select/</loc></url>
   <url><loc>https://px8.org/pagefind-test/</loc></url>
+  <url><loc>https://px8.org/pagefind-test/about/</loc></url>
+  <url><loc>https://px8.org/pagefind-test/documentation/</loc></url>
+  <url><loc>https://px8.org/pagefind-test/explorer/</loc></url>
   <url><loc>https://px8.org/pdftoweb/</loc></url>
   <url><loc>https://px8.org/pdftoweb/reports/cisos-artex/</loc></url>
   <url><loc>https://px8.org/pdftoweb/reports/govramp-rfc-gr-2601/</loc></url>

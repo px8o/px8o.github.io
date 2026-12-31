@@ -52,6 +52,11 @@
     "rmf/prepare/",
     "rmf/select/"
   ],
+  "pagefind-test": [
+    "about/",
+    "documentation/",
+    "explorer/"
+  ],
   "pdftoweb": [
     "reports/cisos-artex/",
     "reports/govramp-rfc-gr-2601/",
