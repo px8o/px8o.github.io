@@ -58,7 +58,9 @@
     "explorer/"
   ],
   "pdftoweb": [
+    "reports/asd-ism-2026-12/",
     "reports/cisos-artex/",
+    "reports/enisa-eucs-2020/",
     "reports/govramp-rfc-gr-2601/",
     "reports/hegseth-articles-of-impeachment/",
     "reports/ilr-103-kosseff/",
