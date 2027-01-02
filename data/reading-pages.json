@@ -73,6 +73,7 @@
     "changes/",
     "integration/",
     "prompts/",
+    "registry/",
     "review/",
     "schemas/",
     "site/"
