@@ -1,0 +1,75 @@
+{
+  "projects": [
+    {
+      "repositoryId": 1501358654,
+      "repository": "px8o/farmbill",
+      "slug": "farmbill",
+      "url": "https://px8.org/farmbill/",
+      "deploymentId": 8885609664,
+      "deployedRevision": "89870536182af9c8d136fbeb380d9567e97c0c37",
+      "publishedAt": "2026-12-27T17:51:27Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/farmbill/deployments/8885609664/statuses"
+    },
+    {
+      "repositoryId": 1477118302,
+      "repository": "px8o/fr-rules",
+      "slug": "fr-rules",
+      "url": "https://px8.org/fr-rules/",
+      "deploymentId": 8911893272,
+      "deployedRevision": "d4309e7ba94dd0ca2b34b1c72623dd7f5f17ba14",
+      "publishedAt": "2026-12-28T19:13:00Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/fr-rules/deployments/8911893272/statuses"
+    },
+    {
+      "repositoryId": 1474993494,
+      "repository": "px8o/inforegs-web",
+      "slug": "inforegs-web",
+      "url": "https://px8.org/inforegs-web/",
+      "deploymentId": 8885618258,
+      "deployedRevision": "ade413ec5b01c97f6ed0f4d0e0a47db3645e6b9c",
+      "publishedAt": "2026-12-27T17:52:21Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/inforegs-web/deployments/8885618258/statuses"
+    },
+    {
+      "repositoryId": 1518710437,
+      "repository": "px8o/pagefind-test",
+      "slug": "pagefind-test",
+      "url": "https://px8.org/pagefind-test/",
+      "deploymentId": 8985336369,
+      "deployedRevision": "4b48226033e6437bcce72769fe477ba98d1606d9",
+      "publishedAt": "2026-12-31T13:13:53Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/pagefind-test/deployments/8985336369/statuses"
+    },
+    {
+      "repositoryId": 1437039476,
+      "repository": "px8o/pdftoweb",
+      "slug": "pdftoweb",
+      "url": "https://px8.org/pdftoweb/",
+      "deploymentId": 8997798910,
+      "deployedRevision": "801321460c11ec97e208e5bb5747e88a241b11d8",
+      "publishedAt": "2027-01-01T02:25:18Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/pdftoweb/deployments/8997798910/statuses"
+    },
+    {
+      "repositoryId": 1521906361,
+      "repository": "px8o/v34",
+      "slug": "v34",
+      "url": "https://px8.org/v34/",
+      "deploymentId": 9026678596,
+      "deployedRevision": "5adf8628ce319b477f42cf77f3481dfcbb1a3cec",
+      "publishedAt": "2027-01-02T15:54:28Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/v34/deployments/9026678596/statuses"
+    },
+    {
+      "repositoryId": 1514218459,
+      "repository": "px8o/v34-audit",
+      "slug": "v34-audit",
+      "url": "https://px8.org/v34-audit/",
+      "deploymentId": 8891566054,
+      "deployedRevision": "6fa3873f5f3a2149aa9ced6763b1bd3d5341618e",
+      "publishedAt": "2026-12-28T00:51:19Z",
+      "evidenceUrl": "https://api.github.com/repos/px8o/v34-audit/deployments/8891566054/statuses"
+    }
+  ],
+  "issues": []
+}

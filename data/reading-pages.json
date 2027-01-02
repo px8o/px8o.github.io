@@ -69,6 +69,14 @@
     "reports/nist-sp-800-53a-r5/",
     "reports/ukas-gen-1/"
   ],
+  "v34": [
+    "changes/",
+    "integration/",
+    "prompts/",
+    "review/",
+    "schemas/",
+    "site/"
+  ],
   "v34-audit": [
     "editorial.html",
     "evidence.html",

@@ -135,6 +135,33 @@
     }
   },
   {
+    "repositoryId": 1521906361,
+    "repository": "px8o/v34",
+    "slug": "v34",
+    "url": "https://px8.org/v34/",
+    "deploymentId": 9026678596,
+    "deployedRevision": "5adf8628ce319b477f42cf77f3481dfcbb1a3cec",
+    "publishedAt": "2027-01-02T15:54:28Z",
+    "evidenceUrl": "https://api.github.com/repos/px8o/v34/deployments/9026678596/statuses",
+    "title": "FedRAMP v34 Migration Guide",
+    "type": "Research",
+    "description": "Trace how enriched profiles change the 2026 site, compare submission schemas and copy planning prompts for each migration stage.",
+    "illustration": "sources/illustrations/v34.svg",
+    "screenshot": {
+      "path": "sources/screenshots/v34.jpg",
+      "url": "https://px8.org/v34/",
+      "capturedAt": "2027-01-02T15:55:04.832Z",
+      "deployedRevision": "5adf8628ce319b477f42cf77f3481dfcbb1a3cec",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "scrollY": 0,
+      "tool": "cua_repl in-app browser (tab.screenshot)",
+      "reviewed": true
+    }
+  },
+  {
     "repositoryId": 1514218459,
     "repository": "px8o/v34-audit",
     "slug": "v34-audit",
